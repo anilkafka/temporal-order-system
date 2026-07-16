@@ -3,10 +3,10 @@ starter.py
 ==========
 Submits order workflows to Temporal.
 
-The starter is a Temporal client — it doesn't execute workflows,
-it just tells Temporal to run them. The worker picks them up.
+The starter is a Temporal client: it doesn't execute workflows,
+it just tells Temporal to run them and The worker picks them up.
 
-Think of this as the Kafka producer — it puts messages on the queue,
+This is like a kafka producer. It puts messages on the queue,
 the consumer (worker) picks them up and processes them.
 
 Usage:
